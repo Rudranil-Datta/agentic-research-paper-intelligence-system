@@ -36,3 +36,6 @@ readme-prompt.txt
 # optional: uncomment if embeddings/index get too large for git
 # paper_embeddings.npy
 # paper_faiss.index
+
+# generated summary cache
+summary_cache.json
