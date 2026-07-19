@@ -1,0 +1,38 @@
+# virtual env
+.venv/
+venv/
+env/
+
+# secrets
+.env
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# local model caches (if downloaded into repo by mistake)
+.cache/
+*.bin
+*.safetensors
+analysis.md 
+improvement.txt
+linked-post.txt
+prompt.txt
+readme-prompt.txt
+
+# optional: uncomment if embeddings/index get too large for git
+# paper_embeddings.npy
+# paper_faiss.index
